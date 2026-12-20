@@ -37,7 +37,7 @@ Unlike gimmicky "robot voice" filters or bitcrushers that sound obviously fake, 
   <img src="assets/demo.gif" alt="999ms 10-second live demonstration showing Clean Passthrough, Hotel Lobby, Dying Router, and 3G Tunnel presets" width="100%" />
 </p>
 
-> **Want to hear the actual degraded voice audio?** Download or play [`assets/demo.mp4`](https://github.com/GGouda/999ms/releases/download/v0.1.0/demo.mp4) (`10s`, real before/after audio processed live through `999ms`'s Opus engine: Clean → Hotel Lobby → Dying Router → 3G Tunnel).
+> **Want to hear the actual degraded voice audio?** Open [`assets/demo.mp4`](assets/demo.mp4) (`10s`, real before/after audio processed live through `999ms`'s Opus engine: Clean → Hotel Lobby → Dying Router → 3G Tunnel).
 
 ---
 
