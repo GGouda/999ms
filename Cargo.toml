@@ -1,0 +1,32 @@
+[package]
+name = "ms999"
+version = "0.1.0"
+edition = "2024"
+description = "999ms — Real-time bad-internet and lagging microphone simulator for Discord, Zoom, and games using Opus"
+license = "MIT"
+repository = "https://github.com/GGouda/999ms"
+keywords = ["voip", "opus", "microphone", "packet-loss", "discord"]
+categories = ["multimedia::audio"]
+
+[[bin]]
+name = "999ms"
+path = "src/main.rs"
+
+[dependencies]
+opus1 = "0.3"
+cpal = "0.18"
+eframe = { version = "0.38", default-features = false, features = ["default_fonts", "glow", "clipboard", "links"] }
+tray-icon = "0.28"
+rtrb = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+directories = "6"
+open = "5"
+rand = "0.9"
+crossbeam-channel = "0.5"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

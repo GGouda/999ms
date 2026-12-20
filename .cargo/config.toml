@@ -1,0 +1,8 @@
+[target.x86_64-pc-windows-gnu]
+linker = "C:\\Program Files\\LLVM\\bin\\clang.exe"
+rustflags = [
+    "-C", "dlltool=C:\\Program Files\\LLVM\\bin\\llvm-dlltool.exe",
+    "-C", "link-arg=--target=x86_64-pc-windows-gnu",
+    "-C", "link-arg=-fuse-ld=lld",
+    "-C", "link-self-contained=yes",
+]
